@@ -3,3 +3,4 @@ Spring 공부 열심히 해보자.
 ### 0. 기본 소양
 * 0-1. [Http 요청/응답 메세지](https://github.com/MoonGyeongHyeon/Spring_Study/wiki/Http-%EC%9A%94%EC%B2%AD-%EC%9D%91%EB%8B%B5-%EB%A9%94%EC%84%B8%EC%A7%80)
 * 0-2. [PUT vs POST](https://github.com/MoonGyeongHyeon/Spring_Study/wiki/PUT-vs-POST)
+* 0-3. [REST API](https://github.com/MoonGyeongHyeon/Spring_Study/wiki/REST-API)
