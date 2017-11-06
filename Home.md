@@ -8,4 +8,4 @@ Spring 공부 열심히 해보자.
 
 ### 1. [스프링 DI를 이용한 객체 생성]()
 
-### 2. [스프링 빈 객체의 라이프사이클]()
+### 2. [스프링 빈 객체의 라이프사이클](https://github.com/MoonGyeongHyeon/Spring_Study/wiki/%EB%B9%88-%EA%B0%9D%EC%B2%B4%EC%9D%98-%EB%9D%BC%EC%9D%B4%ED%94%84%EC%82%AC%EC%9D%B4%ED%81%B4)
